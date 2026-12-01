@@ -3,6 +3,7 @@
 // DIQQAT: VITE_ qiymatlari brauzer kodiga qo'shiladi — tokenni saytga
 // kirgan har kim ko'ra oladi. Shu ish uchun alohida bot ishlating.
 import { grade } from "./grade.js";
+import { countCorrect } from "./storage.js";
 
 const TG_TOKEN = import.meta.env.VITE_TELEGRAM_BOT_TOKEN;
 const TG_CHAT = import.meta.env.VITE_TELEGRAM_CHAT_ID;
@@ -61,7 +62,7 @@ export function deliver(item, target) {
 /** Mavzu holatidan yuboriladigan natija obyektini yasaydi. */
 export function makeItem(profile, topic, s) {
   const total = topic.questions.length;
-  const correct = s.answers.reduce((n, a, i) => n + (a === topic.questions[i].answer ? 1 : 0), 0);
+  const correct = countCorrect(topic, s);
   return {
     uid: `${topic.id}-${s.finishedAt}`,
     name: profile.name,

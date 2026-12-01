@@ -28,8 +28,64 @@ export function getTopicState(db, topic) {
   return s;
 }
 
-export const countCorrect = (topic, s) =>
-  s.answers.reduce((n, a, i) => n + (a === topic.questions[i].answer ? 1 : 0), 0);
+// ---------------------------------------------------------------- aralashtirish
+
+function randInt(n) {
+  if (typeof crypto !== "undefined" && crypto.getRandomValues) {
+    const x = new Uint32Array(1);
+    crypto.getRandomValues(x);
+    return x[0] % n;
+  }
+  return Math.floor(Math.random() * n);
+}
+
+/** 0..n-1 sonlarining tasodifiy tartibi (Fisher–Yates). */
+export function shuffled(n) {
+  const a = Array.from({ length: n }, (_, i) => i);
+  for (let i = n - 1; i > 0; i--) {
+    const j = randInt(i + 1);
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+const identity = (n) => Array.from({ length: n }, (_, i) => i);
+
+/**
+ * Yangi urinish uchun tartib:
+ *   order — qaysi savol nechanchi bo'lib chiqadi (asl savol indekslari)
+ *   opt   — har bir asl savol uchun variantlar tartibi
+ */
+export function newOrder(topic, shuffleQuestions, shuffleOptions) {
+  const n = topic.questions.length;
+  return {
+    order: shuffleQuestions ? shuffled(n) : identity(n),
+    opt: topic.questions.map((q) => (shuffleOptions ? shuffled(q.options.length) : identity(q.options.length))),
+  };
+}
+
+/**
+ * O'quvchiga ko'rsatiladigan ko'rinish: savollar va variantlar urinish tartibida,
+ * to'g'ri javob indeksi ham shunga moslangan. Tartib saqlanmagan (eski) urinishlar o'zgarmaydi.
+ */
+export function arrange(topic, s) {
+  if (topic.arranged) return topic; // allaqachon aralashtirilgan — qayta qilinmaydi
+  if (!s || !Array.isArray(s.order) || s.order.length !== topic.questions.length) return topic;
+  return {
+    ...topic,
+    arranged: true,
+    questions: s.order.map((qi) => {
+      const q = topic.questions[qi];
+      const oo = (s.opt && s.opt[qi]) || identity(q.options.length);
+      return { ...q, options: oo.map((k) => q.options[k]), answer: oo.indexOf(q.answer) };
+    }),
+  };
+}
+
+export const countCorrect = (topic, s) => {
+  const t = arrange(topic, s);
+  return s.answers.reduce((n, a, i) => n + (a === t.questions[i].answer ? 1 : 0), 0);
+};
 
 export const countAnswered = (s) => s.answers.filter((a) => a !== null).length;
 

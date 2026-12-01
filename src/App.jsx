@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from "react";
 import TOPICS from "./data/topics.js";
 import {
   loadDb, saveDb, loadTheme, saveTheme,
-  emptyTopicState, getTopicState,
+  emptyTopicState, getTopicState, newOrder, arrange,
 } from "./lib/storage.js";
+import { SHUFFLE_QUESTIONS, SHUFFLE_OPTIONS } from "./config.js";
 import { TARGETS, deliver, makeItem } from "./lib/submit.js";
 import Header from "./components/Header.jsx";
 import Sidebar from "./components/Sidebar.jsx";
@@ -21,6 +22,9 @@ export default function App() {
 
   const topic = TOPICS.find((t) => t.id === topicId) || null;
   const tstate = topic ? getTopicState(db, topic) : null;
+  // o'quvchiga ko'rinadigan (aralashtirilgan) savollar
+  const shown = topic ? arrange(topic, tstate) : null;
+  const order = (t) => newOrder(t, SHUFFLE_QUESTIONS, SHUFFLE_OPTIONS);
 
   // --- saqlash ---
   useEffect(() => { saveDb(db); }, [db]);
@@ -47,7 +51,9 @@ export default function App() {
     setTopicId(t.id);
     const s = getTopicState(db, t);
     if (s.finished) { setView("result"); return; }
-    if (!s.startedAt) updateTopic(t.id, (x) => ({ ...x, startedAt: Date.now(), attempt: (x.attempt || 0) + 1 }));
+    if (!s.startedAt) {
+      updateTopic(t.id, (x) => ({ ...x, startedAt: Date.now(), attempt: (x.attempt || 0) + 1, ...order(t) }));
+    }
     setView("quiz");
   };
 
@@ -81,7 +87,7 @@ export default function App() {
     const t = topic;
     setDb((d) => {
       const prev = getTopicState(d, t).attempt || 1;
-      const fresh = { ...emptyTopicState(t.questions.length, prev + 1), startedAt: Date.now() };
+      const fresh = { ...emptyTopicState(t.questions.length, prev + 1), startedAt: Date.now(), ...order(t) };
       return { ...d, topics: { ...d.topics, [t.id]: fresh } };
     });
     setView("quiz");
@@ -156,10 +162,10 @@ export default function App() {
           {view === "register" && <Register initial={db.profile} onSubmit={register} />}
           {view === "topics" && <TopicList topics={TOPICS} db={db} onOpen={openTopic} />}
           {view === "quiz" && topic && (
-            <Quiz topic={topic} state={tstate} onChoose={choose} onGo={go} onFinish={finish} />
+            <Quiz topic={shown} state={tstate} onChoose={choose} onGo={go} onFinish={finish} />
           )}
           {view === "result" && topic && (
-            <Result topic={topic} state={tstate} profile={db.profile} onBack={backToTopics} onRetry={retry} />
+            <Result topic={shown} state={tstate} profile={db.profile} onBack={backToTopics} onRetry={retry} />
           )}
         </section>
       </main>
