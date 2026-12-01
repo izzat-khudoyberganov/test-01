@@ -1,0 +1,7 @@
+node_modules
+dist
+.netlify
+
+# Maxfiy kalitlar — GitHub'ga yuklanmaydi
+.env
+.env.local
