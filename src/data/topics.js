@@ -1820,6 +1820,1827 @@ const TOPICS = [
     "explain": "Tadqiqotga asoslanmagan persona — dizaynerning taxmini, xolos."
    }
   ]
+ },
+ {
+  "id": 4,
+  "title": "Ssenariy, User Flow va CJM",
+  "desc": "Foydalanuvchi ssenariysi, User Flow blok-sxemasi, Happy Path, CJM va og'riq nuqtalari.",
+  "questions": [
+   {
+    "n": 1,
+    "q": "Shoshilayotgan talaba ssenariysida qaysi biri kontekst va cheklovga misol?",
+    "options": [
+     "Ekrandagi fon rasmi",
+     "Vaqt ozligi va naqd pul yo'qligi",
+     "Ilova logotipining rangi",
+     "Telefonning ishlab chiqaruvchisi"
+    ],
+    "answer": 1,
+    "explain": "Kontekst va cheklovlar dizayn qarorlariga ta'sir qiladi: tezlik, onlayn to'lov va h.k."
+   },
+   {
+    "n": 2,
+    "q": "User Flow'dagi bitta rombdan odatda nechta yo'l chiqadi?",
+    "options": [
+     "Har doim o'nta yo'l",
+     "Umuman yo'l chiqmaydi",
+     "Faqat bitta yo'l",
+     "Ikkita: «Ha» va «Yo'q»"
+    ],
+    "answer": 3,
+    "explain": "Romb shartni tekshiradi va natijaga qarab ikki yo'nalishga ajratadi."
+   },
+   {
+    "n": 3,
+    "q": "Darsdagi mini-CJM jadvalining ustunlari qaysilar?",
+    "options": [
+     "Kod, server, baza, API kaliti",
+     "Narx, chegirma, soliq miqdori, yetkazib berish muddati",
+     "Bosqich, harakat, hissiy holat, og'riq nuqtasi",
+     "Rang, shrift, ikon, fon rasmi"
+    ],
+    "answer": 2,
+    "explain": "CJM jadvali har bir bosqichda foydalanuvchi nima qiladi va nimani his qiladi, degan savolga javob beradi."
+   },
+   {
+    "n": 4,
+    "q": "CJM da foydalanuvchining hissiy holati odatda qanday ko'rsatiladi?",
+    "options": [
+     "Ijobiy (+) yoki salbiy (−) belgi, emoji yoki kayfiyat chizig'i",
+     "Har bir bosqichda ilova kodida nechta qator yozilgani soni bilan",
+     "Faqat kompaniya logotipi bilan",
+     "Ekran o'lchami piksellarda"
+    ],
+    "answer": 0,
+    "explain": "Hissiyot chizig'i qayerda kayfiyat tushib ketishini yaqqol ko'rsatadi."
+   },
+   {
+    "n": 5,
+    "q": "Ssenariyda «Ali qidiruvga o'z manzilini yozmoqda» deyilgan. Ekranda nima bo'lishi shart?",
+    "options": [
+     "Musiqa tugmasi",
+     "Video pleer",
+     "Qidiruv qatori",
+     "Rasm galereyasi"
+    ],
+    "answer": 2,
+    "explain": "Ssenariydagi har bir harakat interfeysdagi aniq elementga aylanadi."
+   },
+   {
+    "n": 6,
+    "q": "Loyihalash bosqichlarining to'g'ri tartibi qaysi?",
+    "options": [
+     "Wireframe → Ssenariy → User Flow",
+     "Ssenariy → User Flow → Wireframe",
+     "Wireframe → User Flow → Ssenariy",
+     "User Flow → Wireframe → Ssenariy"
+    ],
+    "answer": 1,
+    "explain": "Avval hikoya, keyin qadamlar sxemasi, so'ng ekran skeleti."
+   },
+   {
+    "n": 7,
+    "q": "Kutilmagan holatlar (edge case) User Flow'ga qanday qo'shiladi?",
+    "options": [
+     "Shartli romb orqali alohida tarmoq sifatida",
+     "Alohida rangli rasm qilib yopishtiriladi",
+     "Ular sxemaga umuman qo'shilmaydi",
+     "Faqat sxema ostidagi izohda yoziladi"
+    ],
+    "answer": 0,
+    "explain": "Masalan: «Internet bormi?» rombi → «Yo'q» → xato ekrani va qayta urinish."
+   },
+   {
+    "n": 8,
+    "q": "Ssenariyda «natijalar orasidan eng arzonini tanladi» deyilgan. Ro'yxatda nima bo'lishi kerak?",
+    "options": [
+     "Qorong'i rejim tugmasi",
+     "Ijtimoiy tarmoq tugmalari",
+     "Animatsiyali fon rasmi",
+     "Narx va saralash (filtr)"
+    ],
+    "answer": 3,
+    "explain": "Eng arzonini tanlash uchun narx ko'rinishi va saralash imkoni kerak."
+   },
+   {
+    "n": 9,
+    "q": "Yaxshi ssenariy qaysi to'rt savolga javob beradi?",
+    "options": [
+     "Qancha turadi? Kim yaratgan? Qaysi rangda? Qachon chiqadi?",
+     "Qaysi shrift? Qaysi ikon? Qaysi fon? Qaysi tugma ishlatiladi?",
+     "Nechta ekran? Nechta tugma? Nechta rang? Nechta sahifa bor?",
+     "Kim? Qayerda/qachon? Nima maqsadda? Qanday qadamlar bilan?"
+    ],
+    "answer": 3,
+    "explain": "Ssenariy foydalanuvchi, kontekst, maqsad va qadamlarni aniqlaydi."
+   },
+   {
+    "n": 10,
+    "q": "«Happy Path» nima?",
+    "options": [
+     "Xatolar eng ko'p uchraydigan yo'l",
+     "To'siqlarsiz eng qisqa va ideal yo'l",
+     "Ilovadagi eng chiroyli va rangli ekran",
+     "Faqat administratorlar uchun yo'l"
+    ],
+    "answer": 1,
+    "explain": "Happy Path — foydalanuvchi hech qanday muammosiz maqsadga yetadigan yo'l."
+   },
+   {
+    "n": 11,
+    "q": "Parolni tiklash User Flow'ining to'g'ri tartibi qaysi?",
+    "options": [
+     "Login → «Parolni unutdingizmi?» → SMS kod → Yangi parol → Muvaffaqiyat",
+     "SMS kod → Login → Yangi parol → «Parolni unutdingizmi?» → Muvaffaqiyat",
+     "Yangi parol → SMS kod → Muvaffaqiyat → Login → «Parolni unutdingizmi?»",
+     "«Parolni unutdingizmi?» → Muvaffaqiyat → Login → SMS kod → Yangi parol"
+    ],
+    "answer": 0,
+    "explain": "Foydalanuvchi avval tiklashni so'raydi, shaxsini tasdiqlaydi, keyin yangi parol qo'yadi."
+   },
+   {
+    "n": 12,
+    "q": "CJM dagi eng muhim jihat nima?",
+    "options": [
+     "Og'riq nuqtalarini aniqlab, ularga yechim topish",
+     "Xaritada iloji boricha ko'proq yorqin rang va emoji ishlatish",
+     "Har bir ekranni chiroyli bezash",
+     "Ilovaning narxini belgilash"
+    ],
+    "answer": 0,
+    "explain": "CJM foydalanuvchi qayerda qiynalayotganini ko'rsatadi va dizayn shu joyni yaxshilaydi."
+   },
+   {
+    "n": 13,
+    "q": "Blok-sxemalarda jarayonning boshlanishi va tugashi odatda qanday shakl bilan chiziladi?",
+    "options": [
+     "Yulduz",
+     "Uchburchak (o'tkir burchakli shakl)",
+     "Oval (yumaloq chetli shakl)",
+     "Romb"
+    ],
+    "answer": 2,
+    "explain": "Oval — boshlanish/yakun, to'rtburchak — qadam, romb — shart."
+   },
+   {
+    "n": 14,
+    "q": "Qaysi biri User Flow'dagi qaror nuqtasi (romb) bo'la oladi?",
+    "options": [
+     "«Bosh sahifa»",
+     "«Savatda tovar bormi?»",
+     "«To'lov ekrani»",
+     "«Savat ekrani»"
+    ],
+    "answer": 1,
+    "explain": "Romb ichiga «Ha/Yo'q» javobli savol yoziladi, ekran nomlari esa to'rtburchakka."
+   },
+   {
+    "n": 15,
+    "q": "CJM da «Haydovchi topilmadi» kabi holat nima deb belgilanadi?",
+    "options": [
+     "CTA tugmasi",
+     "Og'riq nuqtasi",
+     "Placeholder",
+     "Happy Path"
+    ],
+    "answer": 1,
+    "explain": "Foydalanuvchini asabiylashtiradigan joy — og'riq nuqtasi."
+   },
+   {
+    "n": 16,
+    "q": "FigJam yoki Miro kabi vositalar nima uchun ishlatiladi?",
+    "options": [
+     "Buxgalteriya hisobotlarini yuritish uchun",
+     "Ilovaning kodini yozish va tekshirish uchun",
+     "Video montaj qilish va effekt qo'shish uchun",
+     "User Flow va CJM sxemalarini chizish uchun"
+    ],
+    "answer": 3,
+    "explain": "Bular jamoa birga ishlaydigan onlayn doskalar: sxema, stiker, o'qlar."
+   },
+   {
+    "n": 17,
+    "q": "Quyidagilardan qaysi biri og'riq nuqtasi (pain point)?",
+    "options": [
+     "Buyurtma bitta bosish bilan muvaffaqiyatli bajarildi",
+     "Foydalanuvchi kerakli tovarni qidiruv orqali bir necha soniyada osongina topib oldi",
+     "Ilova bir soniyada ochilib, tez yuklandi",
+     "To'lov sahifasi tushunarsiz bo'lgani uchun foydalanuvchi chiqib ketadi"
+    ],
+    "answer": 3,
+    "explain": "Og'riq nuqtasi — foydalanuvchini qiynaydigan, asabiylashtiradigan joy."
+   },
+   {
+    "n": 18,
+    "q": "Customer Journey Map (CJM) nima?",
+    "options": [
+     "Dasturchilar uchun yozilgan texnik topshiriq hujjati",
+     "Ilovaning rangli va yakuniy ko'rinishdagi maketi",
+     "Mijozning mahsulot bilan birinchi tanishuvdan foydalanishgacha bo'lgan hissiy sayohati xaritasi",
+     "Ilova ekranlari qaysi tartibda ochilishini ko'rsatuvchi, rang va shriftsiz chizilgan oddiy blok-sxema"
+    ],
+    "answer": 2,
+    "explain": "CJM foydalanuvchining harakatlari bilan birga his-tuyg'ularini ham ko'rsatadi."
+   },
+   {
+    "n": 19,
+    "q": "User Flow'dagi «tupik» nima?",
+    "options": [
+     "Foydalanuvchi chiqib keta olmaydigan holat",
+     "Ha/Yo'q shartli romb",
+     "Foydalanuvchini maqsadga olib boradigan eng qisqa yo'l",
+     "Asosiy harakat tugmasi"
+    ],
+    "answer": 0,
+    "explain": "Tupikda foydalanuvchi orqaga ham, oldinga ham o'ta olmaydi — buning oldini olish kerak."
+   },
+   {
+    "n": 20,
+    "q": "Nega ssenariy dizayn boshlanishidan oldin yoziladi?",
+    "options": [
+     "U ranglarni tanlashni osonlashtiradi",
+     "U logotip chizishga yordam beradi",
+     "U har bir element nima uchun kerakligini ko'rsatadi",
+     "U dasturchilarning kod yozishini ikki baravar tezlashtirib beradi"
+    ],
+    "answer": 2,
+    "explain": "Ssenariysiz chizilgan tugmalar ko'pincha keraksiz yoki noto'g'ri joyda bo'ladi."
+   },
+   {
+    "n": 21,
+    "q": "Ssenariy kimning nuqtai nazaridan yoziladi?",
+    "options": [
+     "Ilovani buyurtma qilgan kompaniya direktorining",
+     "Ilovaning o'zining",
+     "Personaning (aniq foydalanuvchining)",
+     "Dasturchining"
+    ],
+    "answer": 2,
+    "explain": "Ssenariy qahramoni — tadqiqot asosida tuzilgan persona."
+   },
+   {
+    "n": 22,
+    "q": "Quyidagilardan qaysi biri «kutilmagan holat» (edge case)ga misol?",
+    "options": [
+     "«Tugma ko'k bo'lsinmi?»",
+     "«Logotip qayerda turadi?»",
+     "«Shrift qanday bo'ladi?»",
+     "«Parol esdan chiqsa-chi?»"
+    ],
+    "answer": 3,
+    "explain": "Edge case — asosiy yo'ldan chetga chiqadigan holat: parol unutilishi, internet uzilishi va h.k."
+   },
+   {
+    "n": 23,
+    "q": "CJM kompaniyaga nimani ko'rsatadi?",
+    "options": [
+     "Qaysi logotip chiroyliroq ekanini",
+     "Mijoz qaysi paytda hafsalasi pir bo'lib, ilovani tark etishini",
+     "Kompaniyadagi dasturchilarning oylik maoshi qancha bo'lishi kerakligini",
+     "Serverlar sonini qanday kamaytirishni"
+    ],
+    "answer": 1,
+    "explain": "Aynan shu joylarni tuzatish mijozlarni saqlab qoladi."
+   },
+   {
+    "n": 24,
+    "q": "User Flow sxemasida romb nimani bildiradi?",
+    "options": [
+     "Ilovaning bosh ekranini",
+     "Rasm qo'yiladigan joyni",
+     "Butun jarayon tugab, foydalanuvchi chiqadigan joyni",
+     "Qaror qabul qilish nuqtasini (Ha / Yo'q)"
+    ],
+    "answer": 3,
+    "explain": "Romb (Decision Node) — shartli tarmoqlanish: «Ha» yoki «Yo'q»."
+   },
+   {
+    "n": 25,
+    "q": "User Flow va CJM ning asosiy farqi nima?",
+    "options": [
+     "User Flow — harakatlar va ekranlar, CJM — ularga qo'shimcha his-tuyg'ular",
+     "Ular bir xil narsa: ikkalasi ham ekranlar ketma-ketligi, faqat nomi boshqacha",
+     "User Flow faqat ranglar haqida bo'ladi",
+     "CJM faqat dasturchilar uchun tuziladi"
+    ],
+    "answer": 0,
+    "explain": "CJM kengroq: foydalanuvchi nima qilayotgani bilan birga nimani his qilayotganini ham ko'rsatadi."
+   },
+   {
+    "n": 26,
+    "q": "Darsga ko'ra, har bir ortiqcha qadam yoki bosish nimaga olib keladi?",
+    "options": [
+     "Ilovaning ancha tezroq yuklanishiga",
+     "Hech narsaga, qadamlar soni muhim emas",
+     "Foydalanuvchilar sonining ikki barobar oshishiga",
+     "Foydalanuvchilarning bir qismini (10–20%) yo'qotishga"
+    ],
+    "answer": 3,
+    "explain": "Qadamlar qancha ko'p bo'lsa, maqsadga yetmay chiqib ketuvchilar shuncha ko'payadi."
+   },
+   {
+    "n": 27,
+    "q": "CJM qaysi savolga javob beradi?",
+    "options": [
+     "Qaysi rang eng chiroyli ko'rinadi?",
+     "Ilova do'konda necha so'm turadi?",
+     "Foydalanuvchi qaysi bosqichda nimani his qiladi?",
+     "Ilova qaysi dasturlash tilida va qaysi kompyuterda yozilgan?"
+    ],
+    "answer": 2,
+    "explain": "CJM har bir bosqichdagi harakat va hissiyotni ko'rsatadi."
+   },
+   {
+    "n": 28,
+    "q": "User Flow chizishni nimadan boshlash kerak?",
+    "options": [
+     "Logotip eskizini chizishdan",
+     "Shriftlar ro'yxatini tuzishdan",
+     "Ssenariy va foydalanuvchi maqsadidan",
+     "Rang palitrasini tanlashdan"
+    ],
+    "answer": 2,
+    "explain": "Flow foydalanuvchi maqsadiga yetish yo'lini ko'rsatadi, shuning uchun maqsaddan boshlanadi."
+   },
+   {
+    "n": 29,
+    "q": "Onlayn test ilovasida «Barcha savollarga javob berildimi?» rombi. «Yo'q» bo'lsa nima bo'ladi?",
+    "options": [
+     "Darhol natijalar ekrani ochiladi",
+     "Javobsiz savollar ko'rsatiladi",
+     "Test boshidan qayta boshlanadi",
+     "Ilova butunlay yopiladi"
+    ],
+    "answer": 1,
+    "explain": "«Ha» — natijalar ekrani, «Yo'q» — javob berilmagan savollarga qaytish."
+   },
+   {
+    "n": 30,
+    "q": "Pitsa buyurtmasida «hajmni tanladi: kichik, o'rta yoki katta». Qaysi element mos?",
+    "options": [
+     "Rasm placeholder",
+     "Matn kiritish maydoni",
+     "Checkbox",
+     "Radio tugma"
+    ],
+    "answer": 3,
+    "explain": "Bir nechta variantdan faqat bittasini tanlash uchun radio tugma ishlatiladi."
+   },
+   {
+    "n": 31,
+    "q": "User Flow sxemasida o'qlar nimani bildiradi?",
+    "options": [
+     "Ekran o'lchamini",
+     "Harakat yo'nalishini",
+     "Tugma rangini",
+     "Xato xabarini"
+    ],
+    "answer": 1,
+    "explain": "O'qlar foydalanuvchi bir qadamdan keyingisiga qanday o'tishini ko'rsatadi."
+   },
+   {
+    "n": 32,
+    "q": "User Flow nimaning oldini olishga xizmat qiladi?",
+    "options": [
+     "Rang tanlashdagi xatolarning",
+     "Serverdagi texnik nosozliklar va internet uzilishlarining",
+     "Logotip chizishdagi xatolarning",
+     "Ortiqcha bosqichlar va tupik holatlarning"
+    ],
+    "answer": 3,
+    "explain": "Sxemada ortiqcha qadamlar va chiqish yo'li yo'q joylar darhol ko'rinadi."
+   },
+   {
+    "n": 33,
+    "q": "Taksi ilovasida «Haydovchi topilmadi» xabari — eng og'riqli nuqta. Dizayner nima qilishi mumkin?",
+    "options": [
+     "Boshqa tarif yoki kutish vaqtini taklif qilish",
+     "Hech narsa qilmaslik, bu normal holat",
+     "Ilovani avtomatik yopib qo'yish",
+     "Xabarni kichikroq shriftda va kulrang rangda ko'rsatish"
+    ],
+    "answer": 0,
+    "explain": "Og'riq nuqtasida muqobil yo'l taklif qilish mijozni saqlab qoladi."
+   },
+   {
+    "n": 34,
+    "q": "UX dagi «Don't Make Me Think» qoidasi nimani anglatadi?",
+    "options": [
+     "Foydalanuvchi ilovani ochishdan oldin qo'llanmani to'liq o'qishi shart",
+     "Dizayner o'ylamasdan, tez chizishi kerak",
+     "Ilovada umuman matn bo'lmasligi kerak",
+     "Foydalanuvchi amal bajarayotganda o'ylanib qolmasligi kerak"
+    ],
+    "answer": 3,
+    "explain": "Yaxshi interfeys o'z-o'zidan tushunarli bo'ladi — odam bosh qotirmaydi."
+   },
+   {
+    "n": 35,
+    "q": "Ssenariyda «bir bosish bilan buyurtma berdi» deyilgan. Qanday element talab qilinadi?",
+    "options": [
+     "Katta va qulay CTA tugmasi",
+     "Uzun ro'yxatdan o'tish formasi",
+     "Bir nechta tasdiqlash oynasi",
+     "Mayda yozuvli matnli havola"
+    ],
+    "answer": 0,
+    "explain": "Asosiy amal uchun ko'zga tashlanadigan harakatga chaqiruvchi tugma (CTA) kerak."
+   },
+   {
+    "n": 36,
+    "q": "CTA (Call to Action) nima?",
+    "options": [
+     "Asosiy amalni bajarishga undovchi tugma",
+     "Rasm o'rniga qo'yilgan belgi",
+     "Ekranning eng yuqorisidagi katta sarlavha matni",
+     "Ha/Yo'q shartli qaror rombi"
+    ],
+    "answer": 0,
+    "explain": "Masalan: «Buyurtma berish», «Sotib olish», «Ro'yxatdan o'tish»."
+   },
+   {
+    "n": 37,
+    "q": "«Touchpoint» (muloqot nuqtasi) nima?",
+    "options": [
+     "Foydalanuvchi ilovani o'chirib tashlagan payt",
+     "Dizaynerning ish stoli va kompyuteri",
+     "Ilova ekranidagi eng katta va eng yorqin rangga bo'yalgan asosiy tugma",
+     "Foydalanuvchi brend yoki ilova bilan to'qnashadigan har qanday joy"
+    ],
+    "answer": 3,
+    "explain": "Reklama, do'kon sahifasi, ilova ekrani, qo'llab-quvvatlash xizmati — bularning barchasi touchpoint."
+   },
+   {
+    "n": 38,
+    "q": "Kitob ilovasi User Flow'ida «Tizimga kirganmi?» rombi «Yo'q» bo'lsa, odatda nima bo'ladi?",
+    "options": [
+     "PDF fayl darhol yuklab olinadi",
+     "Qidiruv natijalari yo'qolib ketadi",
+     "Kirish (login) ekraniga yo'naltiriladi",
+     "Ilova o'z-o'zidan o'chib qoladi"
+    ],
+    "answer": 2,
+    "explain": "Tizimga kirmagan foydalanuvchi avval login qiladi, so'ng yuklab olishga qaytadi."
+   },
+   {
+    "n": 39,
+    "q": "Darsga ko'ra, CJM birinchi marta qayerda paydo bo'lgan?",
+    "options": [
+     "1980-yillarda xizmat ko'rsatish sohasida",
+     "1990-yilda Internet paydo bo'lishi bilan",
+     "2020-yilda faqat mobil ilovalar uchun",
+     "1950-yillarda televideniye sohasida"
+    ],
+    "answer": 0,
+    "explain": "CJM xizmat ko'rsatishda paydo bo'lib, keyin raqamli mahsulotlarning muhim vositasiga aylangan."
+   },
+   {
+    "n": 40,
+    "q": "«Choy damlash» blok-sxemasini chizish mashqining maqsadi nima?",
+    "options": [
+     "Jarayonni qadamlar ketma-ketligi sifatida ko'rishni o'rganish",
+     "Dasturlash tilida kod yozishni o'rganish",
+     "Ilova uchun shrift tanlashni mashq qilish",
+     "Ilova dizayni uchun choyning eng chiroyli va iliq rangini tanlab olish"
+    ],
+    "answer": 0,
+    "explain": "Oddiy hayotiy jarayon orqali User Flow mantig'i tushuniladi."
+   },
+   {
+    "n": 41,
+    "q": "Quyidagilardan qaysi biri touchpoint (muloqot nuqtasi)?",
+    "options": [
+     "Dizaynerning shaxsiy daftari",
+     "Kompaniyaning server xonasi",
+     "Dasturchi ishlatadigan kod muharriri dasturi",
+     "Ilovaning Play Market'dagi sahifasi"
+    ],
+    "answer": 3,
+    "explain": "Touchpoint — mijoz brend bilan uchrashadigan joy. Ichki ish vositalari bunga kirmaydi."
+   },
+   {
+    "n": 42,
+    "q": "User Flow chizishda birinchi navbatda nima chiziladi?",
+    "options": [
+     "Happy Path — eng qisqa to'g'ri yo'l",
+     "Barcha ehtimoliy xatolar ro'yxati",
+     "Ilova logotipi va nomi",
+     "Ilovaning ranglari va shriftlari"
+    ],
+    "answer": 0,
+    "explain": "Avval asosiy yo'l, keyin unga kutilmagan holatlar (romblar) qo'shiladi."
+   },
+   {
+    "n": 43,
+    "q": "Onlayn test ilovasi uchun qaysi biri Happy Path?",
+    "options": [
+     "Testni ochish → internet uziladi → xato xabari chiqadi",
+     "Testni ochish → savollarga javob berish → natijani ko'rish",
+     "Savol topilmaydi → orqaga qaytish → ilovani yopish",
+     "Parol unutiladi → tiklash → yana parol unutiladi"
+    ],
+    "answer": 1,
+    "explain": "Happy Path'da hech qanday to'siq bo'lmaydi."
+   },
+   {
+    "n": 44,
+    "q": "Pitsa buyurtmasida «ustiga pishloq qo'shishni belgiladi». Qaysi element mos?",
+    "options": [
+     "Qidiruv qatori",
+     "Checkbox",
+     "Slayder",
+     "Radio tugma"
+    ],
+    "answer": 1,
+    "explain": "Qo'shimchani yoqish/o'chirish (belgilash) uchun checkbox ishlatiladi."
+   },
+   {
+    "n": 45,
+    "q": "«1-Click Ordering» (bir bosishda buyurtma) User Flow'i qaysi kompaniya bilan bog'liq?",
+    "options": [
+     "Google",
+     "Telegram",
+     "Amazon",
+     "Apple"
+    ],
+    "answer": 2,
+    "explain": "Amazon bu oqimni patentlagan va u katta qo'shimcha daromad keltirgan."
+   },
+   {
+    "n": 46,
+    "q": "CJM bosqichlarining odatiy tartibi qaysi?",
+    "options": [
+     "Xarid/foydalanish → xabardor bo'lish → doimiy foydalanish → tanishish",
+     "Xabardor bo'lish → tanishish → xarid/foydalanish → doimiy foydalanish",
+     "Doimiy foydalanish → xarid/foydalanish → tanishish → xabardor bo'lish",
+     "Tanishish → doimiy foydalanish → xabardor bo'lish → xarid/foydalanish"
+    ],
+    "answer": 1,
+    "explain": "Mijoz avval mahsulot haqida eshitadi, keyin sinab ko'radi, foydalanadi va qaytib keladi."
+   },
+   {
+    "n": 47,
+    "q": "Foydalanuvchi ssenariysi (User Scenario) nima?",
+    "options": [
+     "Personaning maqsadiga yetish uchun ilovadan qanday foydalanishi haqidagi qisqa hikoya",
+     "Ilovaning barcha ekranlarida ishlatiladigan ranglar, shriftlar va ikonlarning to'liq ro'yxati",
+     "Ilovaning reklama roligi uchun tayyorlangan ssenariy matni",
+     "Ilova kodini qaysi tartibda yozish kerakligini ko'rsatuvchi texnik hujjat"
+    ],
+    "answer": 0,
+    "explain": "Ssenariy — muayyan persona o'z maqsadiga qanday yetishini hikoya qiladi."
+   },
+   {
+    "n": 48,
+    "q": "User Flow nima?",
+    "options": [
+     "Foydalanuvchining hissiy sayohati xaritasi",
+     "Foydalanuvchilar ro'yxati jadvali",
+     "Ssenariydagi qadamlarning vizual blok-sxemasi",
+     "Ilovaning rangli yakuniy dizayni"
+    ],
+    "answer": 2,
+    "explain": "User Flow ekranlar, harakatlar va qaror nuqtalarini sxema ko'rinishida ko'rsatadi."
+   },
+   {
+    "n": 49,
+    "q": "Supermarket saytida xaridorlar to'lov bosqichida chiqib ketmoqda. Eng to'g'ri yechim qaysi?",
+    "options": [
+     "To'lovdan oldin ro'yxatdan o'tishni majburiy qilish",
+     "To'lov qadamlarini qisqartirish va qulay usullar berish",
+     "Savat sahifasiga ko'proq reklama banneri qo'shish",
+     "«To'lash» tugmasini kichikroq qilib qo'yish"
+    ],
+    "answer": 1,
+    "explain": "Og'riq nuqtasi — murakkab to'lov. Uni soddalashtirish xaridni yakunlashga yordam beradi."
+   },
+   {
+    "n": 50,
+    "q": "User Flow sxemasida to'rtburchak nimani bildiradi?",
+    "options": [
+     "Foydalanuvchi hissiyotini",
+     "Qaror qabul qilish shartini",
+     "Ekran yoki qadamni",
+     "Harakat yo'nalishini"
+    ],
+    "answer": 2,
+    "explain": "To'rtburchaklar — ekranlar, romblar — shartlar, o'qlar — yo'nalish."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "title": "Wireframe va Balsamiq",
+  "desc": "Low-fi va High-fi wireframe, placeholder, Balsamiq ishchi muhiti va Quick Add.",
+  "questions": [
+   {
+    "n": 1,
+    "q": "Wireframe'da foydalanuvchi avatari odatda qanday chiziladi?",
+    "options": [
+     "Haqiqiy rangli fotosurat bilan",
+     "Oddiy dumaloq shakl ko'rinishida",
+     "Uchburchak shaklida",
+     "Harakatlanuvchi video bilan"
+    ],
+    "answer": 1,
+    "explain": "Wireframe'da haqiqiy rasm o'rniga oddiy shakl yoki placeholder ishlatiladi."
+   },
+   {
+    "n": 2,
+    "q": "Wireframe qaysi narsani ko'rsatmaydi?",
+    "options": [
+     "Elementlar joylashuvini",
+     "Bloklar tartibini",
+     "Yakuniy rang palitrasini",
+     "Navigatsiya tuzilishini"
+    ],
+    "answer": 2,
+    "explain": "Ranglar keyingi — UI dizayn bosqichida tanlanadi."
+   },
+   {
+    "n": 3,
+    "q": "Balsamiq yaratuvchisining asosiy maqsadi nima edi?",
+    "options": [
+     "Eng chiroyli yakuniy dizaynlarni yaratish",
+     "Kompyuterda qog'oz va qalam tezligida loyihalash",
+     "Dasturchilarning o'rnini to'liq egallash",
+     "Video va animatsiya yaratishni osonlashtirish"
+    ],
+    "answer": 1,
+    "explain": "Balsamiq tezlik va soddalik uchun yaratilgan."
+   },
+   {
+    "n": 4,
+    "q": "Bottom Navigation Bar odatda qayerda joylashadi?",
+    "options": [
+     "Mobil ekranning pastki qismida",
+     "Ekranning chap chetida",
+     "Faqat kompyuter saytlarida",
+     "Ekranning yuqori markazida"
+    ],
+    "answer": 0,
+    "explain": "Pastki navigatsiya paneli bosh barmoq bilan bosishga qulay."
+   },
+   {
+    "n": 5,
+    "q": "Low-fidelity wireframe qanday bo'ladi?",
+    "options": [
+     "Bosiladigan va animatsiyali bo'ladi",
+     "Rangli va pikselgacha aniq bo'ladi",
+     "Haqiqiy fotosuratlar bilan to'ldiriladi",
+     "Oq-qora, sodda va tez chiziladi"
+    ],
+    "answer": 3,
+    "explain": "Low-fi — g'oyani tez tekshirish uchun oddiy chiziqlar bilan chiziladi."
+   },
+   {
+    "n": 6,
+    "q": "Balsamiq'dagi UI Library nima?",
+    "options": [
+     "Toifalarga bo'lingan tayyor elementlar paneli",
+     "Dasturning til va hisob sozlamalari ochiladigan oyna",
+     "Markazdagi oq ish maydoni",
+     "Loyihalar saqlanadigan papka"
+    ],
+    "answer": 0,
+    "explain": "Containers, Forms, Text, Media kabi toifalarda tayyor bloklar bor."
+   },
+   {
+    "n": 7,
+    "q": "High-fi maket odatda qachon tayyorlanadi?",
+    "options": [
+     "Foydalanuvchi tadqiqotidan ham oldin",
+     "Hech qachon, u kerak emas",
+     "Loyiha boshlanishidan oldin, birinchi kuniyoq, tadqiqotsiz",
+     "Tuzilma kelishilgandan keyin, yakuniy bosqichga yaqin"
+    ],
+    "answer": 3,
+    "explain": "Avval tuzilma, keyin uning ustiga detallar."
+   },
+   {
+    "n": 8,
+    "q": "Balsamiq'dagi Canvas nima?",
+    "options": [
+     "Tayyor loyihani PNG yoki PDF qilib eksport qilish oynasi",
+     "Elementlar joylashtiriladigan markaziy ish maydoni",
+     "Tayyor elementlar joylashgan yuqori panel",
+     "Elementni sozlaydigan o'ng panel"
+    ],
+    "answer": 1,
+    "explain": "Canvas — markazdagi oq doska."
+   },
+   {
+    "n": 9,
+    "q": "Darsga ko'ra, katta IT kompaniyalarda yangi funksiya dasturchilarga berilishidan oldin nima qilinadi?",
+    "options": [
+     "Ko'plab eskiz va wireframe bosqichlaridan o'tadi",
+     "Darhol yakuniy rangli dizayn chiziladi",
+     "Foydalanuvchilarga to'g'ridan-to'g'ri chiqariladi",
+     "Hech qanday rejasiz kod yozila boshlaydi"
+    ],
+    "answer": 0,
+    "explain": "Ko'p variantlarni arzon bosqichda sinash xatolarni kamaytiradi."
+   },
+   {
+    "n": 10,
+    "q": "Do'kon mahsulot kartasi wireframe'ida odatda nimalar bo'ladi?",
+    "options": [
+     "Chat oynasi va ovozli qo'ng'iroq tugmasi",
+     "Ob-havo ma'lumoti, bugungi sana, soat va valyuta kursi ko'rsatkichlari",
+     "Rasm o'rni, nom, narx va «Savatga qo'shish» tugmasi",
+     "Faqat katta logotip va kompaniya manzili"
+    ],
+    "answer": 2,
+    "explain": "Karta xaridorga mahsulotni tanlash uchun kerakli asosiy ma'lumotni beradi."
+   },
+   {
+    "n": 11,
+    "q": "Low-fi wireframe High-fi ga nisbatan qanday?",
+    "options": [
+     "Faqat dasturchilar uchun tushunarli bo'ladi",
+     "Ko'proq vaqt talab qiladi va qimmatroq",
+     "Tezroq chiziladi va o'zgartirish osonroq",
+     "Har doim haqiqiy ranglar bilan chiziladi"
+    ],
+    "answer": 2,
+    "explain": "Low-fi g'oyani tez sinash uchun ideal."
+   },
+   {
+    "n": 12,
+    "q": "Wireframe nima?",
+    "options": [
+     "Dasturchilar yozgan va ishlaydigan ilova kodi",
+     "Elementlar joylashuvi va axborot tuzilishini ko'rsatuvchi ekran skeleti",
+     "Ilovaning ranglar va soyalar bilan bezatilgan yakuniy dizayni",
+     "Foydalanuvchining mahsulot bilan bog'liq hissiy sayohatini ko'rsatuvchi xarita"
+    ],
+    "answer": 1,
+    "explain": "Wireframe — ekranning «chizmasi»: nima qayerda turishini ko'rsatadi."
+   },
+   {
+    "n": 13,
+    "q": "Balsamiq'dan qanday foydalanish mumkin?",
+    "options": [
+     "Faqat telefonda, ilova orqali",
+     "Onlayn (balsamiq.cloud) yoki kompyuterga o'rnatib",
+     "Faqat Figma dasturi ichida o'rnatiladigan plagin sifatida",
+     "Faqat qog'ozga chop etilgan holda"
+    ],
+    "answer": 1,
+    "explain": "Balsamiq brauzerda ham, desktop dasturi sifatida ham ishlaydi."
+   },
+   {
+    "n": 14,
+    "q": "Chat ro'yxatida o'qilmagan xabarlar sonini ko'rsatadigan kichik belgi nima deyiladi?",
+    "options": [
+     "Placeholder",
+     "Checkbox",
+     "Badge",
+     "Canvas"
+    ],
+    "answer": 2,
+    "explain": "Badge — odatda dumaloq ichida son yozilgan kichik belgi."
+   },
+   {
+    "n": 15,
+    "q": "Information Architecture nima?",
+    "options": [
+     "Ilova ishlaydigan serverlar va ma'lumotlar bazasi arxitekturasi",
+     "Ilovadagi barcha ranglarning ro'yxati",
+     "Ma'lumotlarning mantiqiy ierarxiyasi va tuzilishi",
+     "Dizaynerlar jamoasining tuzilishi"
+    ],
+    "answer": 2,
+    "explain": "Qaysi ma'lumot qayerda, qaysi tartibda va nimaning ichida turishi."
+   },
+   {
+    "n": 16,
+    "q": "High-fidelity wireframe qanday bo'ladi?",
+    "options": [
+     "Haqiqiy ranglar va detallarga boy",
+     "Faqat oddiy qora matndan iborat bo'ladi",
+     "Rangsiz, oddiy skelet",
+     "Faqat qalam bilan chizilgan"
+    ],
+    "answer": 0,
+    "explain": "High-fi yakuniy dizaynga yaqin: ranglar, shriftlar, aniq o'lchamlar."
+   },
+   {
+    "n": 17,
+    "q": "Wireframe asosan qaysi savolga javob beradi?",
+    "options": [
+     "Ilova necha so'm turadi?",
+     "Server qayerda joylashgan?",
+     "Qaysi element qayerda joylashadi?",
+     "Qaysi rang eng chiroyli ko'rinadi?"
+    ],
+    "answer": 2,
+    "explain": "Wireframe — joylashuv va tuzilma haqida."
+   },
+   {
+    "n": 18,
+    "q": "Wireframe'da qaysi matnlar aniq yozilishi shart?",
+    "options": [
+     "Barcha uzun maqola matnlari",
+     "Sarlavhalar va tugma yozuvlari",
+     "Faqat footer'dagi huquqlar matni",
+     "Hech qanday matn yozilmaydi"
+    ],
+    "answer": 1,
+    "explain": "Masalan, «Sotib olish», «Ro'yxatdan o'tish» — foydalanuvchi tugma nima qilishini bilishi kerak."
+   },
+   {
+    "n": 19,
+    "q": "Balsamiq'dagi Quick Add funksiyasi nima qiladi?",
+    "options": [
+     "Ranglarni avtomatik ravishda tanlab beradi",
+     "Tayyor faylni internetdagi bulutga avtomatik yuklaydi",
+     "Butun loyihani bir zumda o'chirib yuboradi",
+     "Element nomini yozib, uni darhol ekranga qo'yadi"
+    ],
+    "answer": 3,
+    "explain": "Masalan, «Button» deb yozib Enter bosilsa, tugma darhol paydo bo'ladi."
+   },
+   {
+    "n": 20,
+    "q": "Loyihaning boshida nega ranglar va bezaklardan qochiladi?",
+    "options": [
+     "Rangli printerda chop etish qimmat bo'lgani uchun",
+     "Foydalanuvchilar kulrang rangni yoqtirgani uchun",
+     "E'tibor qulaylik va mantiqdan chalg'imasligi uchun",
+     "Dizayn dasturlarida ranglar pullik bo'lgani uchun"
+    ],
+    "answer": 2,
+    "explain": "Rang bo'lsa, hamma rangni muhokama qiladi, tuzilma esa e'tibordan chetda qoladi."
+   },
+   {
+    "n": 21,
+    "q": "Balsamiq'da Smartphone ramkasi nima uchun qo'yiladi?",
+    "options": [
+     "Telefon reklamasini qo'shish uchun",
+     "Tayyor ilovani foydalanuvchi telefoniga avtomatik yuklab berish uchun",
+     "Mobil ekran chegarasi va o'lchamini ko'rsatish uchun",
+     "Ekranga rang berish uchun"
+    ],
+    "answer": 2,
+    "explain": "Ramka elementlarni haqiqiy ekran o'lchamida joylashtirishga yordam beradi."
+   },
+   {
+    "n": 22,
+    "q": "«Karusel» nima?",
+    "options": [
+     "Gorizontal suriladigan kartalar qatori",
+     "Ekranni bloklaydigan oyna",
+     "Tepadan pastga vertikal ochiladigan menyu",
+     "Tugma bosilgandagi tovush"
+    ],
+    "answer": 0,
+    "explain": "Masalan, «Ommabop kitoblar» qatorini chapga-o'ngga surish."
+   },
+   {
+    "n": 23,
+    "q": "Low-fi wireframe'ning asosiy afzalligi nima?",
+    "options": [
+     "Eng chiroyli va yakuniy ko'rinishda",
+     "Foydalanuvchilarga darhol sotiladi",
+     "Avtomatik ravishda kodga aylanadi",
+     "Arzon, tez va o'zgartirish oson"
+    ],
+    "answer": 3,
+    "explain": "Low-fi bilan ko'p g'oyani qisqa vaqtda sinab ko'rish mumkin."
+   },
+   {
+    "n": 24,
+    "q": "Ichiga «X» chizilgan to'rtburchak qanday ataladi?",
+    "options": [
+     "Canvas",
+     "Badge",
+     "Image placeholder",
+     "Call to Action tugmasi"
+    ],
+    "answer": 2,
+    "explain": "Placeholder — keyin haqiqiy rasm qo'yiladigan vaqtinchalik belgi."
+   },
+   {
+    "n": 25,
+    "q": "Wireframe'da bir nechta ekran chizilganda nimaga e'tibor berish kerak?",
+    "options": [
+     "Har bir ekranni butunlay boshqacha uslubda chizish",
+     "Har bir yangi ekranga boshqa rang va boshqa shrift uslubini qo'shib borish",
+     "Ekranlarni o'zaro hech qanday bog'lamaslik",
+     "Bir xil elementlar har ekranda bir xil joyda va ko'rinishda bo'lishi"
+    ],
+    "answer": 3,
+    "explain": "Masalan, pastki navigatsiya paneli barcha ekranlarda bir xil turishi kerak — bu izchillik."
+   },
+   {
+    "n": 26,
+    "q": "Nega tugma yozuvlari wireframe'da aniq yoziladi?",
+    "options": [
+     "Tugmani chiroyliroq ko'rsatish uchun",
+     "Ekrandagi bo'sh joyni to'ldirib, bo'sh qoldirmaslik uchun",
+     "Dasturchi rangni bilib olishi uchun",
+     "Foydalanuvchi tugma nima qilishini tushunishi uchun"
+    ],
+    "answer": 3,
+    "explain": "Tugma matni — uning vazifasi. Usiz sinovchi nimani bosayotganini bilmaydi."
+   },
+   {
+    "n": 27,
+    "q": "Checkbox qachon ishlatiladi?",
+    "options": [
+     "Bir nechta variantni belgilash mumkin bo'lganda",
+     "Faqat bitta variant tanlanishi kerak bo'lganda",
+     "Uzun matn yozish kerak bo'lganda",
+     "Rasm yuklash kerak bo'lganda"
+    ],
+    "answer": 0,
+    "explain": "Masalan, pitsaga bir nechta qo'shimcha tanlash."
+   },
+   {
+    "n": 28,
+    "q": "Wireframe'da rasm o'rniga nima chiziladi?",
+    "options": [
+     "Bo'yalgan qora kvadrat",
+     "Oddiy uchburchak belgisi",
+     "Ichiga yulduzcha chizilgan doira shakli",
+     "Ichiga «X» chizilgan to'rtburchak"
+    ],
+    "answer": 3,
+    "explain": "Diagonal xochli to'rtburchak — rasm o'rni (image placeholder)."
+   },
+   {
+    "n": 29,
+    "q": "Balsamiq'dagi Property Inspector nima qiladi?",
+    "options": [
+     "Ish maydonini kattalashtirib-kichraytiradi",
+     "Loyihani PNG formatida eksport qiladi",
+     "Tanlangan elementning o'lchami, shrifti va holatini sozlaydi",
+     "Barcha tayyor elementlarni toifalarga ajratib, ro'yxat qilib ko'rsatadi"
+    ],
+    "answer": 2,
+    "explain": "U o'ng tomondagi sozlamalar paneli."
+   },
+   {
+    "n": 30,
+    "q": "Darsdagi Login wireframe'ida qaysi elementlar bo'lishi kerak?",
+    "options": [
+     "Xarita, ob-havo vidjeti, yangiliklar lentasi, do'stlar ro'yxati va guruh chat oynasi",
+     "Video pleer, musiqa ro'yxati, reklama banneri va kalendar",
+     "Mahsulotlar karuseli, savat, narxlar jadvali va chegirma",
+     "Logo o'rni, login va parol maydonlari, «Kirish» tugmasi, «Parolni unutdingizmi?»"
+    ],
+    "answer": 3,
+    "explain": "Login ekrani foydalanuvchini tizimga kiritish uchun kerakli minimal elementlardan iborat."
+   },
+   {
+    "n": 31,
+    "q": "Balsamiq'ning qo'lda chizilgandek uslubi qanday psixologik afzallik beradi?",
+    "options": [
+     "Chizma juda qimmat va tayyor ko'rinib, buyurtmachini darhol hayratlantiradi",
+     "Chizma «tayyor emas» ko'rinadi, uni o'zgartirish va tanqid qilish oson",
+     "Foydalanuvchilar uni haqiqiy ilova deb o'ylaydi",
+     "Dizaynerga chizmani o'zgartirmaslikka sabab bo'ladi"
+    ],
+    "answer": 1,
+    "explain": "Eskiz ko'rinishi jamoani rang emas, tuzilma haqida gapirishga undaydi."
+   },
+   {
+    "n": 32,
+    "q": "Balsamiq'ning asosiy kuchli tomoni nima?",
+    "options": [
+     "Tezlik: daqiqalar ichida butun ilova tuzilmasini ko'rsatish",
+     "Professional darajada video montaj qilish va effekt qo'shish imkoniyati",
+     "Tayyor ishlaydigan dastur kodini chiqarishi",
+     "Murakkab 3D animatsiyalar yaratish imkoniyati"
+    ],
+    "answer": 0,
+    "explain": "Piksellar bilan ovora bo'lmasdan g'oyani tez jamoaga ko'rsatish mumkin."
+   },
+   {
+    "n": 33,
+    "q": "Nega wireframe'dan boshlash vaqtni tejaydi?",
+    "options": [
+     "Xato erta topilib, bir daqiqada tuzatiladi",
+     "Chunki wireframe avtomatik ravishda kodga aylanadi",
+     "Chunki buyurtmachi wireframe'ni ko'rmaydi",
+     "Chunki wireframe'ni chizish umuman shart emas"
+    ],
+    "answer": 0,
+    "explain": "3 kunlik chiroyli dizaynni qayta chizgandan ko'ra 15 daqiqalik wireframe'ni o'zgartirish oson."
+   },
+   {
+    "n": 34,
+    "q": "Balsamiq qanday uslubda chizadi?",
+    "options": [
+     "Fotorealistik 3D uslubda",
+     "Eski kompyuter o'yinlaridagi piksel uslubida",
+     "Qo'lda qalam bilan chizilgandek (sketch)",
+     "Faqat kod ko'rinishida"
+    ],
+    "answer": 2,
+    "explain": "Balsamiq elementlari daftarga chizilgan eskizga o'xshaydi."
+   },
+   {
+    "n": 35,
+    "q": "Sketch (eskiz) nima?",
+    "options": [
+     "Kompaniyaning rasmiy logotipi va brend kitobi sahifasi",
+     "Rangli va animatsiyali prototip",
+     "Dasturning yakuniy kodlangan versiyasi",
+     "Qog'ozda qalam bilan tez chizilgan dastlabki chizma"
+    ],
+    "answer": 3,
+    "explain": "Eskiz — g'oyani eng tez va arzon yo'l bilan ko'rsatish."
+   },
+   {
+    "n": 36,
+    "q": "Wireframe jamoaga qanday foyda beradi?",
+    "options": [
+     "Buyurtmachi loyihani ko'rmasdan pul to'laydi",
+     "Dizayner, buyurtmachi va dasturchi tuzilmani oldindan kelishib oladi",
+     "Jamoadagi barcha bahslar va kelishmovchiliklar butunlay va abadiy yo'qoladi",
+     "Dasturchilar dizaynsiz ishlay oladigan bo'ladi"
+    ],
+    "answer": 1,
+    "explain": "Wireframe — hamma bir xil tushunadigan umumiy reja."
+   },
+   {
+    "n": 37,
+    "q": "Balsamiq'dagi «Heading» elementi nima?",
+    "options": [
+     "Tugma",
+     "Rasm",
+     "Ro'yxat",
+     "Sarlavha"
+    ],
+    "answer": 3,
+    "explain": "Heading — matnli sarlavha bloki."
+   },
+   {
+    "n": 38,
+    "q": "Wireframe va mockup farqi nima?",
+    "options": [
+     "Wireframe — rangli, mockup — rangsiz",
+     "Wireframe — skelet, mockup — rang va shriftli statik maket",
+     "Ular bir xil narsa, faqat turli dasturlarda turlicha nomlanadi",
+     "Mockup — kod, wireframe — video"
+    ],
+    "answer": 1,
+    "explain": "Wireframe'dan keyin unga rang va shrift berilib, mockup tayyorlanadi."
+   },
+   {
+    "n": 39,
+    "q": "Kalkulyator eskizini chizish mashqida asosan nimaga e'tibor beriladi?",
+    "options": [
+     "Tugmalarning rangiga",
+     "Reklama bannerlariga",
+     "Kalkulyator logotipiga",
+     "Tugmalarning joylashuviga"
+    ],
+    "answer": 3,
+    "explain": "Eskizda tuzilma — tugmalar qayerda va qanday tartibda turishi muhim."
+   },
+   {
+    "n": 40,
+    "q": "Boshlang'ich wireframe'da nima bo'lmasligi kerak?",
+    "options": [
+     "Haqiqiy fotosuratlar va yorqin ranglar",
+     "Sarlavhalar joyi",
+     "Tugmalar joylashuvi",
+     "Rasm o'rni uchun «X» chizilgan belgilar"
+    ],
+    "answer": 0,
+    "explain": "Boshlang'ich bosqichda faqat tuzilma ko'rsatiladi."
+   },
+   {
+    "n": 41,
+    "q": "Radio tugma qachon ishlatiladi?",
+    "options": [
+     "Parol kiritish kerak bo'lganda",
+     "Faqat bitta variant tanlanishi kerak bo'lganda",
+     "Rasm yuklab olish kerak bo'lganda",
+     "Bir nechta variant belgilanadigan holatda"
+    ],
+    "answer": 1,
+    "explain": "Masalan, hajm: kichik, o'rta yoki katta — faqat bittasi."
+   },
+   {
+    "n": 42,
+    "q": "Wireframe qaysi ikki darajaga bo'linadi?",
+    "options": [
+     "Low-fidelity va High-fidelity",
+     "Light mode va Dark mode",
+     "Mobile version va Desktop version",
+     "Front-end va Back-end"
+    ],
+    "answer": 0,
+    "explain": "Low-fi — sodda va tez, High-fi — batafsil va rangli."
+   },
+   {
+    "n": 43,
+    "q": "«Wireframe» so'zi qaysi sohadan kirib kelgan?",
+    "options": [
+     "Tibbiyot va anatomiyadan",
+     "Kino va 3D grafikadan (simli karkas)",
+     "Moda va tikuvchilikdan",
+     "Qurilish va me'morchilikdagi chizmalardan"
+    ],
+    "answer": 1,
+    "explain": "3D da qahramonlar avval simli karkas ko'rinishida yaratiladi."
+   },
+   {
+    "n": 44,
+    "q": "Balsamiq'da tayyor wireframe'ni odatda qaysi formatda eksport qilish mumkin?",
+    "options": [
+     "PNG yoki PDF",
+     "MP3",
+     "EXE",
+     "ZIP-arxiv kod"
+    ],
+    "answer": 0,
+    "explain": "Rasm yoki hujjat sifatida jamoaga yuborish mumkin."
+   },
+   {
+    "n": 45,
+    "q": "Wireframe odatda qaysi bosqichdan keyin chiziladi?",
+    "options": [
+     "Yakuniy UI dizayndan keyin",
+     "User Flow'dan keyin",
+     "Ilova dasturlangandan keyin",
+     "Ilova sotuvga chiqqandan keyin"
+    ],
+    "answer": 1,
+    "explain": "Ssenariy → User Flow → Wireframe → UI dizayn."
+   },
+   {
+    "n": 46,
+    "q": "Wireframe'da haqiqiy matn o'rniga ko'pincha nima qo'yiladi?",
+    "options": [
+     "Hech narsa qo'yilmaydi, joy butunlay bo'sh qoladi",
+     "Dastur kodining qatorlari",
+     "Tasodifiy emoji belgilari",
+     "Lorem Ipsum yoki gorizontal chiziqlar"
+    ],
+    "answer": 3,
+    "explain": "To'ldiruvchi matn matn bloki qayerda va qancha joy egallashini ko'rsatadi."
+   },
+   {
+    "n": 47,
+    "q": "«Lorem Ipsum» nima?",
+    "options": [
+     "Shrift nomi",
+     "Veb-sahifalar uchun dasturlash tili",
+     "Rang palitrasi",
+     "Lotincha to'ldiruvchi matn"
+    ],
+    "answer": 3,
+    "explain": "Ma'nosi muhim bo'lmagan namuna matn sifatida ishlatiladi."
+   },
+   {
+    "n": 48,
+    "q": "Darsga ko'ra, Balsamiq'ni kim va qachon yaratgan?",
+    "options": [
+     "Jeff Bezos, 1994-yilda",
+     "Peldi Guilizzoni, 2008-yilda",
+     "Steve Jobs, 2007-yilda",
+     "Mark Zuckerberg, 2004-yilda"
+    ],
+    "answer": 1,
+    "explain": "Uning maqsadi kompyuterda «qog'oz va qalam» tezligida loyihalash edi."
+   },
+   {
+    "n": 49,
+    "q": "Buyurtmachi «bu tugma pastda bo'lishi kerak edi» dedi. Qaysi bosqichda buni tuzatish eng arzon?",
+    "options": [
+     "Wireframe bosqichida",
+     "Ilova do'konga chiqqandan keyin",
+     "Yakuniy rangli dizayn bosqichida",
+     "Ilova dasturlab bo'lingandan keyin"
+    ],
+    "answer": 0,
+    "explain": "Qanchalik erta tuzatilsa, shunchalik kam vaqt va pul ketadi."
+   },
+   {
+    "n": 50,
+    "q": "Input (kiritish maydoni) nima?",
+    "options": [
+     "Rasm qo'yiladigan bo'sh joy",
+     "Bosilganda sahifa almashadigan tugma",
+     "Foydalanuvchi matn kiritadigan maydon",
+     "Sahifa pastidagi aloqa bloki"
+    ],
+    "answer": 2,
+    "explain": "Ism, login, parol, qidiruv — bularning barchasi input."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "title": "Axure RP va kulrang ierarxiya",
+  "desc": "Axure RP vidjetlari, sahifalar, interaktivlik, grayscale va wireframe'ni Figma'ga o'tkazish.",
+  "questions": [
+   {
+    "n": 1,
+    "q": "Nega ikkilamchi matnlar ochroq tusda beriladi?",
+    "options": [
+     "Ular eng muhim bo'lgani uchun",
+     "Asosiy ma'lumotdan e'tiborni tortib olmasligi uchun",
+     "Printer siyohini tejash uchun",
+     "Ular foydalanuvchiga umuman ko'rinmay qolishi uchun"
+    ],
+    "answer": 1,
+    "explain": "Ochroq tus ularni «ikkinchi darajali» qilib ko'rsatadi."
+   },
+   {
+    "n": 2,
+    "q": "Figma'ga wireframe rasmini qo'ygandan keyin nima qilish tavsiya etiladi?",
+    "options": [
+     "Uni boshqa faylga ko'chirib, asl nusxani o'chirish",
+     "Uni rangli filtr bilan bo'yash",
+     "Uni qulflab (Lock), ustidan dizayn chizish",
+     "Uni darhol o'chirib tashlash"
+    ],
+    "answer": 2,
+    "explain": "Qulflangan rasm tasodifan siljimaydi."
+   },
+   {
+    "n": 3,
+    "q": "Axure RP da kitob kartasi bosilganda Book_details sahifasi ochilishi qaysi harakat bilan qilinadi?",
+    "options": [
+     "Open Link (havola ochish)",
+     "Lock (qulflash)",
+     "Grayscale (kulrang)",
+     "Export (eksport)"
+    ],
+    "answer": 0,
+    "explain": "Interactions orqali elementga «Open Link» harakati beriladi."
+   },
+   {
+    "n": 4,
+    "q": "Ko'p qatorli katta matn yozish maydoni nima deyiladi?",
+    "options": [
+     "Checkbox",
+     "Radio",
+     "Badge",
+     "Textarea"
+    ],
+    "answer": 3,
+    "explain": "Textarea — uzun xabar yozish uchun maydon."
+   },
+   {
+    "n": 5,
+    "q": "Axure RP da login to'g'ri kiritilsa profil ochiladi. Noto'g'ri kiritilsa nima bo'lishi mumkin?",
+    "options": [
+     "Qizil ogohlantirish xabari chiqadi",
+     "Profil baribir ochilib ketadi",
+     "Sahifa bo'sh oq ekranga aylanadi",
+     "Dastur butunlay o'chib qoladi"
+    ],
+    "answer": 0,
+    "explain": "Axure'da bunday shartli holatlar oldindan sinab ko'riladi."
+   },
+   {
+    "n": 6,
+    "q": "Grayscale nima?",
+    "options": [
+     "Ilovaning tunda ishlatiladigan qorong'i (dark) rejimi sozlamasi",
+     "Faqat yorqin ranglardan iborat palitra",
+     "Rasmlarni siqish usuli",
+     "Oq, qora va kulrang tuslardan iborat rangsiz palitra"
+    ],
+    "answer": 3,
+    "explain": "Wireframe'larda grayscale bilan ishlanadi."
+   },
+   {
+    "n": 7,
+    "q": "Wireframe'da kulrang tuslar nima uchun ishlatiladi?",
+    "options": [
+     "Ekranni chiroyliroq ko'rsatish uchun",
+     "Foydalanuvchini asosiy ma'lumotdan ataylab chalg'itish uchun",
+     "Rangsiz ham elementlarning muhimligini ko'rsatish uchun",
+     "Printer siyohini tejash uchun"
+    ],
+    "answer": 2,
+    "explain": "To'qroq element muhimroq ko'rinadi — ierarxiya rangsiz ham bilinadi."
+   },
+   {
+    "n": 8,
+    "q": "Footer nima?",
+    "options": [
+     "Rasm o'rniga qo'yilgan belgi",
+     "Bosh sahifadagi katta banner",
+     "Sahifa tepasidagi logotip va menyu",
+     "Sahifa pastidagi aloqa va huquqlar bloki"
+    ],
+    "answer": 3,
+    "explain": "Footer — sahifaning eng quyi qismi."
+   },
+   {
+    "n": 9,
+    "q": "Darsdagi mashqda Figma'da qaysi kenglikdagi Desktop frame yaratiladi?",
+    "options": [
+     "1440 piksel",
+     "360 piksel",
+     "100 piksel",
+     "10 000 piksel"
+    ],
+    "answer": 0,
+    "explain": "1440px — kompyuter ekrani uchun keng tarqalgan frame kengligi."
+   },
+   {
+    "n": 10,
+    "q": "Dynamic Panel nima?",
+    "options": [
+     "Barcha sahifalarni ko'rsatuvchi daraxtsimon panel",
+     "Bir joyda bir nechta holatni (state) ko'rsatuvchi interaktiv blok",
+     "Sahifaning eng pastidagi aloqa ma'lumotlari va mualliflik huquqi bloki",
+     "Rasm o'rniga qo'yiladigan «X» belgili to'rtburchak"
+    ],
+    "answer": 1,
+    "explain": "Masalan: bitta joyda «Kirish» va «Ro'yxatdan o'tish» shakllari almashib ko'rinadi."
+   },
+   {
+    "n": 11,
+    "q": "Figma'ning Axure RP ga nisbatan kuchli tomoni nima?",
+    "options": [
+     "Saytning ma'lumotlar bazasini va serverlarini boshqarish",
+     "Chiroyli va zamonaviy vizual UI dizayn yaratish",
+     "Murakkab shartli mantiq yozish",
+     "Faqat kulrang wireframe chizish"
+    ],
+    "answer": 1,
+    "explain": "Figma — UI dizayn uchun, Axure — murakkab mantiqli prototiplar uchun."
+   },
+   {
+    "n": 12,
+    "q": "«Home_books» sahifa nomi nimani bildiradi?",
+    "options": [
+     "Kitoblar saytining bosh sahifasi",
+     "Foydalanuvchi profili",
+     "Qidiruv natijalari",
+     "Kitob o'qish ekranining shrift sozlamalari"
+    ],
+    "answer": 0,
+    "explain": "Home — bosh sahifa."
+   },
+   {
+    "n": 13,
+    "q": "Hero section'dagi e'tibor tortuvchi tugma grayscale'da qanday beriladi?",
+    "options": [
+     "Shaffof",
+     "To'q kulrang",
+     "Och kulrang",
+     "Oq"
+    ],
+    "answer": 1,
+    "explain": "Eng muhim harakat — eng to'q tusda."
+   },
+   {
+    "n": 14,
+    "q": "Axure RP dagi Canvas nima?",
+    "options": [
+     "Tayyor vidjetlar joylashgan kutubxona",
+     "Markaziy pikselli ish maydoni",
+     "Sahifalar daraxti",
+     "Eksport sozlamalari"
+    ],
+    "answer": 1,
+    "explain": "Canvas'da vidjetlar joylashtiriladi."
+   },
+   {
+    "n": 15,
+    "q": "Sanalar va muallif nomlari grayscale'da qaysi tusda beriladi?",
+    "options": [
+     "Oq",
+     "Shaffof",
+     "To'q kulrang",
+     "O'rta kulrang"
+    ],
+    "answer": 3,
+    "explain": "Ikkilamchi ma'lumot — o'rta kulrang."
+   },
+   {
+    "n": 16,
+    "q": "Axure RP dagi «Widget» (vidjet) nima?",
+    "options": [
+     "Loyihani saqlash formati",
+     "Tayyor UI element (to'rtburchak, matn, tugma va h.k.)",
+     "Sahifalar daraxti",
+     "Dasturni ishlatish uchun har oy to'lanadigan obuna narxi"
+    ],
+    "answer": 1,
+    "explain": "Vidjetlarni ish maydoniga sudrab qo'yib, maket yig'iladi."
+   },
+   {
+    "n": 17,
+    "q": "Qaysi biri sahifaga professional tarzda berilgan nom?",
+    "options": [
+     "Sahifa!!!final",
+     "yangi sahifa 2",
+     "Search_results",
+     "asdfgh"
+    ],
+    "answer": 2,
+    "explain": "Nom inglizcha, qisqa, ma'noli bo'ladi, so'zlar pastki chiziq bilan ajratiladi."
+   },
+   {
+    "n": 18,
+    "q": "Wireframe'ni Figma'ga eksport qilishdan asosiy maqsad nima?",
+    "options": [
+     "Uni o'chirib tashlab, butun loyihani noldan qaytadan boshlash",
+     "Uni ijtimoiy tarmoqlarda reklama sifatida joylash",
+     "Uni Figma ichida avtomatik ravishda kodga aylantirish",
+     "Uni UI dizayn uchun asosiy qolip (reference) qilib ishlatish"
+    ],
+    "answer": 3,
+    "explain": "Wireframe ustidan aynan shu proporsiyada chiroyli dizayn chiziladi."
+   },
+   {
+    "n": 19,
+    "q": "«Book_details» sahifasi nimani ko'rsatadi?",
+    "options": [
+     "Barcha kitoblar ro'yxatini",
+     "Tanlangan kitob haqida batafsil ma'lumotni",
+     "Foydalanuvchi parolini",
+     "Saytning bosh sahifasidagi katta reklama banneri"
+    ],
+    "answer": 1,
+    "explain": "Details — tafsilotlar sahifasi."
+   },
+   {
+    "n": 20,
+    "q": "Rectangle vidjetidan nimalar yasaladi?",
+    "options": [
+     "Sarlavha, banner, karta va tugmalar",
+     "Faqat sahifa nomlari",
+     "Faqat video va audio fayllar",
+     "Faqat dasturning sozlamalari"
+    ],
+    "answer": 0,
+    "explain": "To'rtburchak — deyarli har bir blokning asosi."
+   },
+   {
+    "n": 21,
+    "q": "Fikr-mulohaza formasi wireframe'ida qaysi elementlar bo'ladi?",
+    "options": [
+     "Mahsulot karuseli, savat, chegirma, to'lov kartasi",
+     "Logotip, menyu bo'limlari, katta banner va mualliflik huquqi matni",
+     "Ism maydoni, yulduzcha baholash, katta matn maydoni, «Yuborish»",
+     "Video pleer, musiqa ro'yxati, xarita, ob-havo vidjeti"
+    ],
+    "answer": 2,
+    "explain": "Forma faqat fikr yuborish uchun kerakli maydonlardan iborat."
+   },
+   {
+    "n": 22,
+    "q": "Axure RP prototipini qanday ko'rib chiqish mumkin?",
+    "options": [
+     "HTML sifatida saqlab, brauzerda haqiqiy sayt kabi ochib",
+     "Faqat qog'ozga chop etib",
+     "Faqat video formatda yozib",
+     "Faqat telefonga alohida mobil ilova sifatida o'rnatib ko'rish orqali"
+    ],
+    "answer": 0,
+    "explain": "Axure prototipi brauzerda bosib ko'riladigan sahifaga aylanadi."
+   },
+   {
+    "n": 23,
+    "q": "Axure RP ning Figma'ga nisbatan kuchli tomoni nima?",
+    "options": [
+     "Shartlar va murakkab mantiqli prototiplash",
+     "Musiqa yaratish",
+     "Eng chiroyli va zamonaviy rangli UI dizayn yaratish",
+     "Video montaj qilish"
+    ],
+    "answer": 0,
+    "explain": "Axure'da «agar ... bo'lsa» kabi shartlar bilan haqiqiy ilovaga o'xshash prototip yasaladi."
+   },
+   {
+    "n": 24,
+    "q": "Darsga ko'ra, tayyor wireframe Figma'ga qaysi formatda o'tkaziladi?",
+    "options": [
+     "MP3 yoki WAV",
+     "PNG yoki SVG",
+     "EXE yoki APK",
+     "MP4 yoki AVI"
+    ],
+    "answer": 1,
+    "explain": "Rasm sifatida eksport qilinib, Figma'ga yuklanadi."
+   },
+   {
+    "n": 25,
+    "q": "Ko'p ekranli mobil loyihada qaysi qoidaga amal qilinadi?",
+    "options": [
+     "Ekranlar hech qanday tartibsiz, tasodifiy joylashtiriladi",
+     "Har bir ekranga boshqa uslub beriladi",
+     "Har bir ekran boshqa o'lchamda chiziladi",
+     "Barcha ekranlar bir xil o'lcham va uslubda bo'ladi"
+    ],
+    "answer": 3,
+    "explain": "Izchillik (Consistency) foydalanuvchini chalkashtirmaydi."
+   },
+   {
+    "n": 26,
+    "q": "Professional ish oqimining (workflow) to'g'ri tartibi qaysi?",
+    "options": [
+     "Ssenariy → User Flow → Wireframe → Figma'da UI → Front-end kod",
+     "Figma'da UI → Ssenariy → Front-end kod → User Flow → Wireframe",
+     "Wireframe → Front-end kod → Ssenariy → Figma'da UI → User Flow",
+     "Front-end kod → Figma'da UI → Wireframe → User Flow → Ssenariy"
+    ],
+    "answer": 0,
+    "explain": "Har bir bosqich keyingisi uchun asos bo'ladi."
+   },
+   {
+    "n": 27,
+    "q": "Interfeysning asosiy «g'ishti» bo'lgan vidjet qaysi?",
+    "options": [
+     "Video",
+     "Chart (diagramma)",
+     "Circle (doira)",
+     "Rectangle (to'rtburchak)"
+    ],
+    "answer": 3,
+    "explain": "To'rtburchakdan sarlavha, banner, karta va tugmalar yasaladi."
+   },
+   {
+    "n": 28,
+    "q": "Export nima?",
+    "options": [
+     "Loyihani butunlay o'chirib tashlash",
+     "Loyihani tashqi fayl (PNG, SVG, PDF) sifatida saqlash",
+     "Loyihaga yangi sahifa qo'shish",
+     "Loyihadagi barcha matnlarni boshqa tilga avtomatik tarjima qilish"
+    ],
+    "answer": 1,
+    "explain": "Eksport qilingan faylni jamoaga yuborish yoki Figma'ga qo'yish mumkin."
+   },
+   {
+    "n": 29,
+    "q": "Grayscale wireframe'da eng muhim tugma qanday tusda beriladi?",
+    "options": [
+     "Och kulrang",
+     "O'rta kulrang",
+     "Oq",
+     "To'q kulrang"
+    ],
+    "answer": 3,
+    "explain": "To'q tus e'tiborni birinchi bo'lib tortadi."
+   },
+   {
+    "n": 30,
+    "q": "To'q kulrang (#1E293B) odatda nima uchun ishlatiladi?",
+    "options": [
+     "Sahifaning orqa foni uchun",
+     "Sahifadagi bo'limlarni bir-biridan ajratuvchi och qutilar uchun",
+     "Asosiy sarlavhalar va eng muhim tugmalar (CTA) uchun",
+     "Ikkilamchi sanalar uchun"
+    ],
+    "answer": 2,
+    "explain": "Eng muhim narsa eng to'q bo'ladi."
+   },
+   {
+    "n": 31,
+    "q": "Darsga ko'ra, Axure RP qachondan beri mavjud?",
+    "options": [
+     "2002-yildan",
+     "2015-yildan",
+     "1985-yildan",
+     "2023-yildan"
+    ],
+    "answer": 0,
+    "explain": "Axure RP — uzoq yillardan beri ishlatiladigan professional vosita."
+   },
+   {
+    "n": 32,
+    "q": "Qaysi biri Axure RP da yozish mumkin bo'lgan shartli mantiqqa misol?",
+    "options": [
+     "«Barcha tugmalar ko'k rangda bo'lsin»",
+     "«Savatda 3 tadan ko'p tovar bo'lsa, 10% chegirma ko'rinsin»",
+     "«Kompaniya logotipi har doim ekranning chap yuqori burchagida tursin»",
+     "«Shrift o'lchami 16 piksel bo'lsin»"
+    ],
+    "answer": 1,
+    "explain": "Axure RP da dasturchi kabi «agar ... bo'lsa, ...» shartlari yoziladi."
+   },
+   {
+    "n": 33,
+    "q": "Balsamiq bilan solishtirganda Axure RP ning kamchiligi nima?",
+    "options": [
+     "O'rganish qiyinroq va ko'proq vaqt talab qiladi",
+     "Faqat qog'ozda ishlaydi",
+     "Unda umuman wireframe yoki sahifa chizib bo'lmaydi",
+     "Bitta ham sahifa yarata olmaydi"
+    ],
+    "answer": 0,
+    "explain": "Ko'p imkoniyat — murakkabroq interfeys va ko'proq o'rganish vaqti."
+   },
+   {
+    "n": 34,
+    "q": "«Vizual og'irlik» (Visual Weight) qoidasi nima deydi?",
+    "options": [
+     "Element qanchalik to'q bo'lsa, ko'z unga shunchalik birinchi qaraydi",
+     "Ekrandagi barcha elementlar bir xil rang va bir xil o'lchamda bo'lishi shart",
+     "Element qanchalik och bo'lsa, u shunchalik muhim hisoblanadi",
+     "Eng katta rasm har doim eng muhim element bo'ladi"
+    ],
+    "answer": 0,
+    "explain": "To'qlik orqali foydalanuvchi e'tibori boshqariladi."
+   },
+   {
+    "n": 35,
+    "q": "Axure RP nima?",
+    "options": [
+     "Faqat qo'lda chizilgan eskizlar uchun mo'ljallangan oddiy dastur",
+     "Video montaj va animatsiya yaratish dasturi",
+     "Fotosuratlarni tahrirlash va filtr qo'shish dasturi",
+     "Murakkab wireframe, shartli mantiq va interaktiv prototiplar dasturi"
+    ],
+    "answer": 3,
+    "explain": "Axure RP professional, batafsil va interaktiv maketlar uchun ishlatiladi."
+   },
+   {
+    "n": 36,
+    "q": "Och kulrang (#F1F5F9) odatda nima uchun ishlatiladi?",
+    "options": [
+     "Ikkilamchi matnlar, ramkalar va sanalar uchun",
+     "Sahifaning orqa foni va bo'limlarni ajratuvchi qutilar uchun",
+     "Qizil ogohlantirish va xato xabarlari hamda bildirishnomalar uchun",
+     "Eng muhim harakat tugmalari va sarlavhalar uchun"
+    ],
+    "answer": 1,
+    "explain": "Och kulrang bo'limlarni bir-biridan yumshoq ajratadi."
+   },
+   {
+    "n": 37,
+    "q": "«Reference Layer» nima?",
+    "options": [
+     "Figma'da dizayn uchun fon qilib qo'yilgan asosiy qolip",
+     "Kulrang tuslar palitrasi",
+     "Sahifalarni boshqaradigan panel",
+     "Loyihaning mijozga topshiriladigan yakuniy rangli versiyasi"
+    ],
+    "answer": 0,
+    "explain": "Wireframe rasmi pastki qatlamga qo'yiladi va uning ustidan chiziladi."
+   },
+   {
+    "n": 38,
+    "q": "Nega sahifalarni to'g'ri nomlash muhim?",
+    "options": [
+     "Ranglar chiroyli chiqishi uchun",
+     "Sahifa tezroq yuklanishi uchun",
+     "Dastur bepul bo'lishi uchun",
+     "Jamoada chalkashlik bo'lmasligi uchun"
+    ],
+    "answer": 3,
+    "explain": "Hamma qaysi sahifa haqida gap ketayotganini aniq biladi."
+   },
+   {
+    "n": 39,
+    "q": "O'rta kulrang (#94A3B8) odatda nima uchun ishlatiladi?",
+    "options": [
+     "Asosiy sarlavhalar va eng muhim harakat tugmalari uchun",
+     "Ikkilamchi matnlar, ramkalar, sanalar va muallif nomlari uchun",
+     "Sahifaning orqa foni va bo'limlarni ajratuvchi qutilar uchun",
+     "Faqat logotip va kompaniya nomi uchun"
+    ],
+    "answer": 1,
+    "explain": "O'rta kulrang muhimligi past bo'lgan ma'lumotlar uchun."
+   },
+   {
+    "n": 40,
+    "q": "Grayscale ierarxiyasida oq (#FFFFFF) nima uchun ishlatiladi?",
+    "options": [
+     "Ikkilamchi matnlar va sanalar uchun",
+     "Asosiy sarlavha va CTA tugmalari uchun",
+     "Fon va ustki kartalar uchun",
+     "Xato xabarlari uchun"
+    ],
+    "answer": 2,
+    "explain": "Oq — eng toza fon."
+   },
+   {
+    "n": 41,
+    "q": "Sahifalarni nomlashda qaysi qoidaga amal qilinadi?",
+    "options": [
+     "Faqat raqamlar, bosh harflar va maxsus belgilardan iborat",
+     "Har safar tasodifiy harflar bilan",
+     "Inglizcha, qisqa, ma'noli, so'zlar pastki chiziq bilan",
+     "Iloji boricha uzun va tushunarsiz"
+    ],
+    "answer": 2,
+    "explain": "Masalan: Home_books, Search_results, Profile."
+   },
+   {
+    "n": 42,
+    "q": "Sayt Header bloki odatda nimalardan iborat?",
+    "options": [
+     "Aloqa ma'lumotlari va mualliflik huquqi",
+     "Logo, menyu bo'limlari va «Kirish» tugmasi",
+     "Kitoblar ro'yxati va narxlar jadvali",
+     "Faqat katta fon rasmi va video"
+    ],
+    "answer": 1,
+    "explain": "Header — sahifaning eng yuqori qismi."
+   },
+   {
+    "n": 43,
+    "q": "Axure RP dagi sahifalar daraxti nimani ko'rsatadi?",
+    "options": [
+     "Sahifalar qancha turadi",
+     "Har bir sahifaning rangini",
+     "Qaysi sahifa qaysi sahifaning ichida joylashganini",
+     "Har bir sahifani jamoadagi qaysi dizayner chizganini"
+    ],
+    "answer": 2,
+    "explain": "Daraxt sahifalarning ierarxiyasini ko'rsatadi."
+   },
+   {
+    "n": 44,
+    "q": "Hero section nima?",
+    "options": [
+     "Foydalanuvchi profilining sozlamalar sahifasi",
+     "Sahifaning eng pastidagi aloqa va huquqlar bloki",
+     "Ekranning o'ng chetida vaqti-vaqti bilan ochiladigan kichik reklama oynasi",
+     "Bosh sahifadagi katta banner bloki: sarlavha, tavsif va CTA"
+    ],
+    "answer": 3,
+    "explain": "Hero — tashrif buyuruvchi birinchi ko'radigan asosiy blok."
+   },
+   {
+    "n": 45,
+    "q": "Nega wireframe'ni to'g'ridan-to'g'ri kodga aylantirish qiyin?",
+    "options": [
+     "Chunki dasturchilar wireframe'ni o'qiy olmaydi",
+     "Chunki wireframe har doim faqat qog'ozda qalam bilan chiziladi",
+     "Unda yakuniy ranglar, shriftlar va aniq o'lchamlar yo'q",
+     "Chunki wireframe juda ko'p rangdan iborat"
+    ],
+    "answer": 2,
+    "explain": "Shuning uchun avval Figma'da to'liq UI dizayn chiziladi."
+   },
+   {
+    "n": 46,
+    "q": "Axure RP ayniqsa qayerda qadrlanadi?",
+    "options": [
+     "Bolalar uchun rasm chizish darslarida",
+     "Oddiy shaxsiy blog va portfolio sahifalarini chiroyli bezashda",
+     "Musiqa yozish va tahrirlash studiyalarida",
+     "Bank ilovalari va murakkab korporativ tizimlarni sinashda"
+    ],
+    "answer": 3,
+    "explain": "Murakkab mantiqli tizimlarni dasturlashdan oldin sinab ko'rish imkonini beradi."
+   },
+   {
+    "n": 47,
+    "q": "Balsamiq va Axure RP ning asosiy farqi nima?",
+    "options": [
+     "Balsamiq — dastur kodini yozish, Axure RP — video montaj va effektlar qilish",
+     "Ular bir xil dastur, faqat nomlari boshqacha",
+     "Balsamiq — tezkor eskiz, Axure RP — aniq va batafsil texnik maket",
+     "Balsamiq — rangli dizayn, Axure RP — faqat matn"
+    ],
+    "answer": 2,
+    "explain": "Balsamiq tezlik uchun, Axure RP murakkab va interaktiv loyihalar uchun."
+   },
+   {
+    "n": 48,
+    "q": "Axure RP dagi «Interactions» nima?",
+    "options": [
+     "Kulrang tuslar palitrasi",
+     "Sahifalarning nomlari ro'yxati",
+     "Element bosilganda sodir bo'ladigan harakatlar",
+     "Loyihadan eksport qilingan tayyor PNG rasm fayli"
+    ],
+    "answer": 2,
+    "explain": "Masalan: bosilganda boshqa sahifaga o'tish yoki blokni ko'rsatish."
+   },
+   {
+    "n": 49,
+    "q": "Axure RP dagi Pages paneli nima qiladi?",
+    "options": [
+     "Tayyor loyihani avtomatik ravishda internetga yuklab beradi",
+     "Ranglar palitrasini saqlaydi",
+     "Elementlarning o'lchamini sozlaydi",
+     "Sahifalarni ierarxik daraxt ko'rinishida boshqaradi"
+    ],
+    "answer": 3,
+    "explain": "Barcha sahifalar tartibli daraxt shaklida ko'rinadi."
+   },
+   {
+    "n": 50,
+    "q": "Darsdagi mahsulot kartasi mashqida narx qaysi tusda beriladi?",
+    "options": [
+     "Oq",
+     "Och kulrang",
+     "To'q kulrang",
+     "Shaffof"
+    ],
+    "answer": 2,
+    "explain": "Narx muhim ma'lumot, shuning uchun to'q tusda ajratiladi."
+   }
+  ]
  }
 ];
 

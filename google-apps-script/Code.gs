@@ -17,6 +17,9 @@ const TOPICS = {
   1: "UX va UI nima?",
   2: "UX/UI tamoyillari va dizayn jarayoni",
   3: "Foydalanuvchi tadqiqoti va persona",
+  4: "Ssenariy, User Flow va CJM",
+  5: "Wireframe va Balsamiq",
+  6: "Axure RP va kulrang ierarxiya",
 };
 const TOPIC_IDS = Object.keys(TOPICS).map(Number);
 const CLASSES = [8, 9];
